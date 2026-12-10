@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b10">
+  <title>Private</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+  <div class="grain"></div>
+  <main class="shell">
+    <header class="top"><span class="dot"></span><span>PRIVATE SPACE</span><span class="lock">● ЗАКРЫТО</span></header>
+
+    <section id="checking" class="screen active">
+      <div class="orb"></div>
+      <p class="eyebrow">СИСТЕМА ДОСТУПА</p>
+      <h1>Проверка<br><em>на работу</em></h1>
+      <p class="muted">Пожалуйста, подождите. Выполняется проверка.</p>
+      <div class="loader"><i></i></div>
+      <p class="tiny">Если вы видите эту страницу, доступ к личному разделу не предоставлен.</p>
+    </section>
+
+    <section id="welcome" class="screen">
+      <p class="eyebrow">ДОСТУП ПОДТВЕРЖДЁН</p>
+      <div class="line"></div>
+      <h1>Если ты это<br><em>видишь...</em></h1>
+      <p class="lead">значит, пара дней работы были не зря.</p>
+      <button class="primary" data-next="intro">Открыть дальше <span>↗</span></button>
+    </section>
+
+    <section id="intro" class="screen">
+      <p class="eyebrow">НЕБОЛЬШОЕ ВСТУПЛЕНИЕ</p>
+      <h2>Ну привет,<br><em>что ли.</em></h2>
+      <div class="copy">
+        <p>Как ты? Как дела? Как ты там вообще, как на личном?</p>
+        <p>Хотя это уже не моё дело. Ну ладно, не суть.</p>
+        <p>Просто на последок нашего общения решил сделать что-то необычное.</p>
+        <p>Честно, делать подобное я начал ещё после ситуации с Глебом. Потом у нас всё наладилось, и я забросил эту затею. Но сейчас решил вернуться к тому, что когда-то начал.</p>
+        <p>Если захочешь, ниже можешь ответить на несколько вопросов. Конечно, это совершенно необязательно.</p>
+      </div>
+      <div class="questions">
+        <label for="answers">Можешь написать ответ здесь</label>
+        <textarea id="answers" rows="5" placeholder="Как ты сейчас? Как дела? Что нового?.."></textarea>
+        <p class="tiny">Ответ будет отправлен только после подключения защищённого сервера.</p>
+        <button class="secondary" id="saveAnswer">Сохранить ответ <span>↗</span></button>
+      </div>
+      <button class="text-button" data-next="next">Далее →</button>
+    </section>
+
+    <section id="next" class="screen">
+      <p class="eyebrow">ЕЩЁ ОДНА СТРАНИЦА</p>
+      <h2>Продолжение<br><em>следует...</em></h2>
+      <p class="lead">Здесь появится твой следующий текст. Пока оставим это место свободным.</p>
+      <button class="primary" data-next="reaction">Далее <span>↗</span></button>
+    </section>
+
+    <section id="reaction" class="screen">
+      <p class="eyebrow">ПЕРЕД ТЕМ КАК ЗАКОНЧИТЬ</p>
+      <h2>Хочешь оставить<br><em>реакцию?</em></h2>
+      <div class="reactions" role="group" aria-label="Выбрать реакцию">
+        <button class="reaction" data-reaction="❤️">❤️</button>
+        <button class="reaction" data-reaction="🔥">🔥</button>
+        <button class="reaction" data-reaction="💔">💔</button>
+        <button class="reaction" data-reaction="😔">😔</button>
+      </div>
+      <p id="reactionStatus" class="tiny">Выбери то, что ближе.</p>
+      <button class="primary" data-next="memories">Далее <span>↗</span></button>
+    </section>
+
+    <section id="memories" class="screen">
+      <p class="eyebrow">НАПОСЛЕДОК</p>
+      <h2>Несколько<br><em>моментов.</em></h2>
+      <p class="lead">Здесь будет галерея твоих фотографий и видео.</p>
+      <div class="placeholder-grid"><div>ФОТО 01</div><div>ВИДЕО 02</div><div>ФОТО 03</div></div>
+      <p class="tiny">Конец первой версии.</p>
+    </section>
+
+    <footer>MADE QUIETLY <span>✦</span> JUST FOR ONE</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
